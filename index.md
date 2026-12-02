@@ -1,4 +1,4 @@
 I hope I can stop coughing tonight
 
-**Check** *my* [complains](weather.html)
+**Check** *my* [complains](weather)
 ![rain_image](Rain%20image.jpg)
