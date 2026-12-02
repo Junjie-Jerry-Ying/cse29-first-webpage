@@ -1,17 +1,20 @@
-#Weather Record
-##Generally raining
+# Weather Record
+## Generally raining
 Expect **rain every day**. Keep an *umbrella* nearby and ~~leave it at home~~ bring it along!
 > A good week for warm drinks and indoor plans.
 
--Monday, rain
--Tuesday, rain and wind
--Wednesday, rain
--Thursday, rain
+- Monday, rain
+- Tuesday, rain and wind
+- Wednesday, rain
+- Thursday, rain
 
 
 ##Next week plan
 - [x] Find umbrella
 - [ ] Pack bags
+
+1. aa
+2. bb
 
 | Days | Weather |
 | --- | --- |
