@@ -1,4 +1,4 @@
 I hope I can stop coughing tonight
 
-**Check** *my* [complains]([https://www.weather.gov/](https://junjie-jerry-ying.github.io/cse29-first-webpage/weather))
+**Check** *my* [complains](weather.html)
 ![rain_image](Rain%20image.jpg)
